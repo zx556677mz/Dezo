@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DEZO | Structural AI</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="logo">DEZO</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="analysis.html">Analysis</a></li>
+    <li><a href="codes.html">ACI Codes</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Welcome to <span>DEZO</span></h1>
+  <p>Your Smart Companion in Structural Design & Analysis</p>
+  <a href="analysis.html" class="btn">Start Analysis</a>
+</section>
+
+<section class="features">
+  <div class="card">🧠 AI-Based Analysis</div>
+  <div class="card">📐 ACI 318 Code</div>
+  <div class="card">🧱 Interactive 3D Models</div>
+</section>
+
+<footer>
+  <p>Contact: 
+    <a href="https://wa.me/97710250271" target="_blank">WhatsApp</a> | 
+    <a href="https://instagram.com/mblll.1" target="_blank">Instagram</a>
+  </p>
+  <p>© 2026 DEZO</p>
+</footer>
+
+<script>
+gsap.from("h1",{duration:1,y:-50,opacity:0,ease:"bounce"});
+gsap.from("p",{duration:1,x:-100,opacity:0,delay:0.5});
+gsap.from(".card",{duration:1,y:50,opacity:0,stagger:0.3,delay:1});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DEZO | Analysis</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="logo">DEZO</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="analysis.html">Analysis</a></li>
+    <li><a href="codes.html">ACI Codes</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+<div class="panel">
+<h2>Structural Inputs</h2>
+
+<label>Slab Type</label>
+<select id="slabType">
+<option>Flat Plate</option>
+<option>Flat Plate with Edge Beam</option>
+<option>Flat Slab</option>
+<option>Flat Slab with Edge Beam</option>
+<option>Waffle Slab</option>
+<option>Solid Slab with Main Beam</option>
+<option>Solid Slab with Main & Secondary Beam</option>
+</select>
+
+<label>Column Type</label>
+<select id="columnType">
+<option value="rect_interior">Rectangular Interior</option>
+<option value="rect_edge">Rectangular Edge</option>
+<option value="rect_corner">Rectangular Corner</option>
+<option value="circ_interior">Circular Interior</option>
+<option value="circ_edge">Circular Edge</option>
+<option value="circ_corner">Circular Corner</option>
+</select>
+
+<label>Slab Thickness (m)</label>
+<input id="h" value="0.2">
+
+<label>Concrete Cover (m)</label>
+<input id="cover" value="0.04">
+
+<label>Bar Diameter (m)</label>
+<input id="db" value="0.016">
+
+<label>fc' (MPa)</label>
+<input id="fc" value="30">
+
+<label>Wu (kN/m²)</label>
+<input id="wu" value="12">
+
+<label>Lx (m)</label>
+<input id="lx" value="6">
+
+<label>Ly (m)</label>
+<input id="ly" value="6">
+
+<button onclick="analyze()">Run Analysis</button>
+
+<div id="result"></div>
+<div id="warning"></div>
+<canvas id="resultChart" width="400" height="200"></canvas>
+</div>
+
+<div id="scene"></div>
+
+</div>
+
+<script src="engine.js"></script>
+<script src="3d.js"></script>
+
+</body>
+</html>
